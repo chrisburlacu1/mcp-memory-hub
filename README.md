@@ -74,7 +74,7 @@ Add this block to your `claude_desktop_config.json` (usually located at `%APPDAT
   "mcpServers": {
     "global-memory-hub-mcp-server": {
       "command": "node",
-      "args": ["C:/Users/Chris/projects/mcp-global-memory-hub/dist/index.js"]
+      "args": ["/path/to/global-memory-hub-mcp-server/dist/index.js"]
     }
   }
 }
